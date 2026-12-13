@@ -1,0 +1,1 @@
+{"name":"Local: 7","url":"c:\\Users\\DELL\\Desktop\\codeforces\\1300rating\\7.cpp","tests":[{"id":1760120536812,"input":"9\n1\n2\n3\n6\n13\n15\n255\n10101\n1000000\n","output":"NO\nNO\nNO\nNO\nYES\nYES\nYES\nYES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\DELL\\Desktop\\codeforces\\1300rating\\7.cpp","group":"local","local":true}

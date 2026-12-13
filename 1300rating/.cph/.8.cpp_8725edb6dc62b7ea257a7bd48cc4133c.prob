@@ -1,0 +1,1 @@
+{"name":"Local: 8","url":"c:\\Users\\DELL\\Desktop\\codeforces\\1300rating\\8.cpp","tests":[{"id":1760280557188,"input":"4\n3\n1 3 6\n3\n1 3 5\n3\n1 3 4\n4\n1 2 3 7","output":"1 3 2\n2 3 2\n3 2 2\n4 4 4 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\DELL\\Desktop\\codeforces\\1300rating\\8.cpp","group":"local","local":true}
